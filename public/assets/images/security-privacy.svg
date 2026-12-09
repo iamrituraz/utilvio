@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="270" viewBox="0 0 420 270" fill="none">
+  <defs>
+    <linearGradient id="spGrad" x1="0" y1="0" x2="420" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFF4FF"/>
+      <stop offset="100%" stop-color="#ECFDF3"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="270" rx="20" fill="url(#spGrad)"/>
+  <circle cx="210" cy="135" r="88" fill="#155EEF" fill-opacity="0.08"/>
+  <path d="M210 48L280 78V132C280 178 249 216 210 230C171 216 140 178 140 132V78L210 48Z" fill="#FFFFFF" stroke="#155EEF" stroke-width="2.5"/>
+  <path d="M210 66L264 90V132C264 168 240 198 210 210C180 198 156 168 156 132V90L210 66Z" fill="#EFF4FF"/>
+  <circle cx="210" cy="134" r="30" fill="#16A34A"/>
+  <path d="M197 134L206 143L224 125" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="46" y="42" width="104" height="36" rx="10" fill="#FFFFFF" stroke="#D0E0FF"/>
+  <text x="62" y="64" fill="#155EEF" font-family="system-ui, sans-serif" font-size="11" font-weight="700">Zero Log Policy</text>
+  <rect x="272" y="192" width="114" height="36" rx="10" fill="#FFFFFF" stroke="#BBF7D0"/>
+  <text x="286" y="214" fill="#15803D" font-family="system-ui, sans-serif" font-size="11" font-weight="700">100% Free Access</text>
+</svg>

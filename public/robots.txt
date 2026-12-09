@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Allow: /assets/
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /login
+Disallow: /register
+Disallow: /forgot-password
+Disallow: /reset-password
+Disallow: /email/verify
+
+Sitemap: https://everydaystool.com/sitemap.xml

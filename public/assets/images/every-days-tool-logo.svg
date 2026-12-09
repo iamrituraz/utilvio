@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="48" viewBox="0 0 240 48" fill="none">
+  <defs>
+    <linearGradient id="edtLogoGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#155EEF"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="40" height="40" rx="12" fill="url(#edtLogoGrad)"/>
+  <path d="M16 18h16M16 24h11M16 30h16" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="32.5" cy="24" r="3.2" fill="#38BDF8"/>
+  <text x="56" y="25" fill="#0F172A" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="800" letter-spacing="-0.4">Every Days Tool</text>
+  <text x="56" y="39" fill="#64748B" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="600">Every Tool You Need, Every Day.</text>
+</svg>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ToolNest Automated QA Report</title>
+<style>
+body{font-family:Inter,system-ui,sans-serif;background:#F8FAFC;color:#101828;margin:0;padding:32px}
+.wrap{max-width:1180px;margin:0 auto}
+.card{background:#fff;border:1px solid #E2E8F0;border-radius:14px;padding:20px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi{background:#F8FAFC;border:1px solid #E2E8F0;border-radius:10px;padding:14px}
+.kpi .val{font-size:22px;font-weight:700;color:#155EEF}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{border-bottom:1px solid #E2E8F0;padding:10px 8px;text-align:left}
+th{background:#F8FAFC;color:#475467;font-weight:600}
+.pass{color:#16A34A;font-weight:700}.fail{color:#DC2626;font-weight:700}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<h1>ToolNest Automated QA Report</h1>
+<p>Generated at: 2026-12-08T06:21:42+00:00 | Base URL: http://localhost:8000</p>
+<div class="grid">
+<div class="kpi"><div>Discovered Routes</div><div class="val">215</div></div>
+<div class="kpi"><div>Tested Routes</div><div class="val">134</div></div>
+<div class="kpi"><div>Successful Routes</div><div class="val">134</div></div>
+<div class="kpi"><div>Failed Routes</div><div class="val">0</div></div>
+<div class="kpi"><div>Skipped Routes</div><div class="val">56</div></div>
+<div class="kpi"><div>Viewport Combinations</div><div class="val">40</div></div>
+<div class="kpi"><div>Responsive Failures</div><div class="val">0</div></div>
+<div class="kpi"><div>Visual Failures</div><div class="val">1</div></div>
+<div class="kpi"><div>A11y Violations</div><div class="val">0</div></div>
+<div class="kpi"><div>Functional Failures</div><div class="val">2</div></div>
+</div>
+</div>
+<div class="card">
+<h2>Test Suites</h2>
+<table><thead><tr><th>Suite</th><th>Status</th><th>Exit Code</th></tr></thead><tbody><tr><td>phpunit</td><td><span class="pass">PASS</span></td><td>0</td></tr><tr><td>HomepageLayoutTest</td><td><span class="pass">PASS</span></td><td>0</td></tr><tr><td>NavigationTest</td><td><span class="pass">PASS</span></td><td>0</td></tr><tr><td>ToolWorkspaceTest</td><td><span class="fail">FAIL</span></td><td>2</td></tr><tr><td>LivewireInteractionTest</td><td><span class="fail">FAIL</span></td><td>2</td></tr><tr><td>ResponsiveLayoutTest</td><td><span class="pass">PASS</span></td><td>0</td></tr><tr><td>AccessibilityTest</td><td><span class="pass">PASS</span></td><td>0</td></tr><tr><td>VisualRegressionTest</td><td><span class="fail">FAIL</span></td><td>2</td></tr></tbody></table>
+</div>
+<div class="card">
+<h2>Issues</h2>
+<table><thead><tr><th>Severity</th><th>Page URL</th><th>Category</th><th>Viewport</th><th>Component</th><th>Description</th><th>Recommended Fix</th></tr></thead><tbody><tr><td>P1</td><td>ToolWorkspaceTest</td><td>browser_functional</td><td>1440x900</td><td>ToolWorkspaceTest</td><td>Dusk suite ToolWorkspaceTest failed.</td><td>Check tests/Browser/screenshots or Dusk failure logs.</td></tr><tr><td>P1</td><td>LivewireInteractionTest</td><td>browser_functional</td><td>1440x900</td><td>LivewireInteractionTest</td><td>Dusk suite LivewireInteractionTest failed.</td><td>Check tests/Browser/screenshots or Dusk failure logs.</td></tr><tr><td>P2</td><td>VisualRegressionTest</td><td>visual_regression</td><td>1440x900 / 375x812</td><td>screenshot-diff</td><td>Screenshot diff exceeded configured threshold.</td><td>Inspect diff PNG in tests/Browser/Screenshots/diff/ before approving baseline.</td></tr></tbody></table>
+</div>
+</div>
+</body>
+</html>

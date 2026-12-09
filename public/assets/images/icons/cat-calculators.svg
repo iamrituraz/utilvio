@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="calcBg" x1="8" y1="4" x2="40" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="calcScreen" x1="13" y1="9" x2="35" y2="17" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#6EE7B7"/>
+    </linearGradient>
+  </defs>
+  <rect x="9" y="5" width="30" height="38" rx="6" fill="url(#calcBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="13" y="9" width="22" height="8" rx="2" fill="url(#calcScreen)"/>
+  <rect x="15" y="11.5" width="8" height="2.5" rx="1" fill="#0F766E" opacity="0.55"/>
+  <circle cx="31" cy="13" r="1.5" fill="#0F766E"/>
+  <rect x="13" y="21" width="5" height="4" rx="1.2" fill="#94A3B8"/>
+  <rect x="21.5" y="21" width="5" height="4" rx="1.2" fill="#94A3B8"/>
+  <rect x="30" y="21" width="5" height="4" rx="1.2" fill="#F97316"/>
+  <rect x="13" y="27.5" width="5" height="4" rx="1.2" fill="#E2E8F0"/>
+  <rect x="21.5" y="27.5" width="5" height="4" rx="1.2" fill="#E2E8F0"/>
+  <rect x="30" y="27.5" width="5" height="4" rx="1.2" fill="#3B82F6"/>
+  <rect x="13" y="34" width="5" height="4.5" rx="1.2" fill="#E2E8F0"/>
+  <rect x="21.5" y="34" width="5" height="4.5" rx="1.2" fill="#E2E8F0"/>
+  <rect x="30" y="34" width="5" height="4.5" rx="1.2" fill="#10B981"/>
+</svg>

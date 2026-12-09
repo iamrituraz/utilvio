@@ -1,0 +1,39 @@
+/* Every Days Tool User & Admin Workspace Styles */
+.tn-workspace-sidebar {
+    min-height: calc(100vh - 60px);
+    background-color: var(--tn-card);
+    border-right: 1px solid var(--tn-border);
+}
+
+.tn-workspace-sidebar .nav-link {
+    color: var(--tn-secondary-text);
+    border-radius: 10px;
+    padding: 0.52rem 0.82rem;
+    font-size: 0.88rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    transition: all 0.15s ease;
+}
+
+.tn-workspace-sidebar .nav-link:hover,
+.tn-workspace-sidebar .nav-link.active {
+    background-color: #EFF4FF;
+    color: var(--tn-primary);
+    font-weight: 600;
+}
+
+[data-bs-theme="dark"] .tn-workspace-sidebar .nav-link:hover,
+[data-bs-theme="dark"] .tn-workspace-sidebar .nav-link.active {
+    background-color: rgba(21, 94, 239, 0.2);
+    color: #93C5FD;
+}
+
+@media (max-width: 991.98px) {
+    .tn-workspace-sidebar {
+        min-height: auto;
+        border-right: none;
+        border-bottom: 1px solid var(--tn-border);
+    }
+}

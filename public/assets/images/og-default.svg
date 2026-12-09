@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#155EEF"/>
+    </linearGradient>
+    <linearGradient id="ogBadge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#ogBg)"/>
+  <circle cx="1040" cy="120" r="240" fill="#3B82F6" opacity="0.16"/>
+  <circle cx="140" cy="560" r="210" fill="#8B5CF6" opacity="0.16"/>
+
+  <rect x="84" y="96" width="76" height="76" rx="20" fill="url(#ogBadge)"/>
+  <path d="M104 121h36M104 134h24M104 147h36" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="140" cy="134" r="5.5" fill="#0F172A"/>
+
+  <text x="180" y="132" fill="#E0F2FE" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700" letter-spacing="1.2">EVERYDAYSTOOL.COM</text>
+  <text x="180" y="164" fill="#93C5FD" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="500">All-in-One Online Tools Platform</text>
+
+  <text x="84" y="282" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="72" font-weight="800" letter-spacing="-1.5">Every Days Tool</text>
+  <text x="84" y="346" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="36" font-weight="600">Every Tool You Need, Every Day.</text>
+  <text x="84" y="404" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="24">100+ Free Online Calculators, AI Utilities, PDF, Image, SEO &amp; Developer Tools</text>
+
+  <rect x="84" y="458" width="230" height="54" rx="27" fill="#155EEF"/>
+  <text x="122" y="493" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="700">100% Free Tools</text>
+
+  <rect x="334" y="458" width="250" height="54" rx="27" fill="#1E293B" stroke="#475569" stroke-width="2"/>
+  <text x="372" y="493" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="600">No Sign-Up Needed</text>
+</svg>

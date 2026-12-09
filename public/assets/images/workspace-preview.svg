@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="280" viewBox="0 0 480 280" fill="none">
+  <rect width="480" height="280" rx="20" fill="#F4F8FF" stroke="#D0E0FF"/>
+  <rect x="28" y="28" width="204" height="224" rx="14" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="46" y="54" fill="#667085" font-family="system-ui, sans-serif" font-size="11" font-weight="700">INPUT PANEL</text>
+  <rect x="46" y="70" width="168" height="28" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="46" y="110" width="168" height="28" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="46" y="150" width="168" height="28" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="46" y="196" width="168" height="34" rx="9" fill="#155EEF"/>
+  <text x="90" y="218" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700">Calculate Free</text>
+  <rect x="248" y="28" width="204" height="224" rx="14" fill="#FFFFFF" stroke="#D5E2FF"/>
+  <text x="266" y="54" fill="#155EEF" font-family="system-ui, sans-serif" font-size="11" font-weight="700">LIVE OUTPUT &amp; CHART</text>
+  <rect x="266" y="68" width="168" height="60" rx="10" fill="#ECFDF3" stroke="#BBF7D0"/>
+  <text x="282" y="106" fill="#15803D" font-family="system-ui, sans-serif" font-size="22" font-weight="800">₹21,695.58</text>
+  <circle cx="350" cy="190" r="42" stroke="#155EEF" stroke-width="14" stroke-dasharray="165 100"/>
+  <circle cx="350" cy="190" r="42" stroke="#F59E0B" stroke-width="14" stroke-dasharray="95 200" stroke-dashoffset="-165"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="watchRim" x1="10" y1="10" x2="38" y2="42" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+  </defs>
+  <rect x="21" y="5" width="6" height="4" rx="1.2" fill="#475569"/>
+  <path d="M35 12l2.5-2.5" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="24" cy="26" r="16" fill="url(#watchRim)"/>
+  <circle cx="24" cy="26" r="12.5" fill="#FFFFFF"/>
+  <circle cx="24" cy="26" r="2" fill="#EF4444"/>
+  <path d="M24 26V17.5" stroke="#1E293B" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M24 26l5.5 3.5" stroke="#EF4444" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="24" cy="15.5" r="1" fill="#94A3B8"/>
+  <circle cx="34.5" cy="26" r="1" fill="#94A3B8"/>
+  <circle cx="13.5" cy="26" r="1" fill="#94A3B8"/>
+  <circle cx="24" cy="36.5" r="1" fill="#94A3B8"/>
+</svg>

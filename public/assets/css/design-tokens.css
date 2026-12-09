@@ -1,0 +1,78 @@
+:root {
+    --tn-primary: #155EEF;
+    --tn-primary-hover: #004EEB;
+    --tn-secondary: #2563EB;
+    --tn-purple: #7C3AED;
+    --tn-dark-text: #101828;
+    --tn-secondary-text: #475467;
+    --tn-muted-text: #667085;
+    --tn-bg: #F8FAFC;
+    --tn-card: #FFFFFF;
+    --tn-surface: #F1F5F9;
+    --tn-border: #E2E8F0;
+    --tn-success: #16A34A;
+    --tn-warning: #F59E0B;
+    --tn-danger: #DC2626;
+    --tn-radius-sm: 8px;
+    --tn-radius-md: 12px;
+    --tn-radius-lg: 16px;
+    --tn-radius-xl: 20px;
+    --tn-shadow-xs: 0 1px 2px rgba(16, 24, 40, 0.05);
+    --tn-shadow-sm: 0 2px 6px rgba(16, 24, 40, 0.06), 0 1px 2px rgba(16, 24, 40, 0.04);
+    --tn-shadow-md: 0 12px 28px -6px rgba(21, 94, 239, 0.12), 0 4px 10px -2px rgba(16, 24, 40, 0.05);
+    --tn-shadow-search: 0 16px 38px -10px rgba(21, 94, 239, 0.16), 0 4px 12px rgba(16, 24, 40, 0.05);
+    --tn-font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --bs-primary: #155EEF;
+    --bs-primary-rgb: 21, 94, 239;
+    --bs-link-color: #155EEF;
+    --bs-link-color-rgb: 21, 94, 239;
+    --bs-link-hover-color: #004EEB;
+    --bs-link-hover-color-rgb: 0, 78, 235;
+}
+
+[data-bs-theme="dark"] {
+    --bs-body-bg: #0B1120;
+    --bs-body-color: #E2E8F0;
+    --bs-secondary-bg: #111827;
+    --bs-tertiary-bg: #1E293B;
+    --bs-border-color: rgba(148, 163, 184, 0.22);
+    --bs-link-color: #93C5FD;
+    --bs-link-color-rgb: 147, 197, 253;
+    --bs-link-hover-color: #BFDBFE;
+    --bs-link-hover-color-rgb: 191, 219, 254;
+    --tn-dark-text: #F8FAFC;
+    --tn-secondary-text: #CBD5E1;
+    --tn-muted-text: #94A3B8;
+    --tn-bg: #0B1120;
+    --tn-card: #111827;
+    --tn-surface: #1E293B;
+    --tn-border: rgba(148, 163, 184, 0.22);
+    --tn-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+    --tn-shadow-md: 0 14px 30px -8px rgba(21, 94, 239, 0.25);
+}
+
+[data-bs-theme="dark"] .text-primary {
+    color: #93C5FD !important;
+}
+
+[data-bs-theme="dark"] .text-body-secondary {
+    color: #CBD5E1 !important;
+}
+
+[data-bs-theme="dark"] .badge.text-bg-light,
+[data-bs-theme="dark"] .text-bg-light {
+    background-color: #1E293B !important;
+    color: #E2E8F0 !important;
+    border-color: rgba(148, 163, 184, 0.28) !important;
+}
+
+html, body {
+    font-family: var(--tn-font-sans);
+    background-color: var(--tn-bg);
+    color: var(--tn-dark-text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}

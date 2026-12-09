@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="340" viewBox="0 0 520 340" fill="none">
+  <defs>
+    <linearGradient id="htBg" x1="0" y1="0" x2="520" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFF4FF"/>
+      <stop offset="55%" stop-color="#EEF2FF"/>
+      <stop offset="100%" stop-color="#F5F3FF"/>
+    </linearGradient>
+    <linearGradient id="htBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#155EEF"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="340" rx="24" fill="url(#htBg)"/>
+  <circle cx="450" cy="60" r="90" fill="#155EEF" fill-opacity="0.08"/>
+  <circle cx="70" cy="290" r="70" fill="#7C3AED" fill-opacity="0.09"/>
+
+  <!-- Main Window -->
+  <rect x="44" y="40" width="330" height="236" rx="18" fill="#FFFFFF" stroke="#D0E0FF" stroke-width="1.5"/>
+  <rect x="44" y="40" width="330" height="38" rx="18" fill="#F8FAFC"/>
+  <circle cx="68" cy="59" r="5" fill="#F87171"/>
+  <circle cx="84" cy="59" r="5" fill="#FBBF24"/>
+  <circle cx="100" cy="59" r="5" fill="#34D399"/>
+  <rect x="126" y="51" width="140" height="16" rx="8" fill="#E2E8F0"/>
+
+  <!-- Code & Input Lines -->
+  <rect x="64" y="96" width="136" height="68" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="76" y="110" width="76" height="8" rx="4" fill="#94A3B8" fill-opacity="0.5"/>
+  <rect x="76" y="126" width="108" height="10" rx="5" fill="#155EEF" fill-opacity="0.22"/>
+  <rect x="76" y="143" width="64" height="8" rx="4" fill="#CBD5E1"/>
+
+  <!-- Result Panel -->
+  <rect x="212" y="96" width="142" height="104" rx="12" fill="#ECFDF3" stroke="#BBF7D0"/>
+  <text x="226" y="118" fill="#15803D" font-family="system-ui, sans-serif" font-size="11" font-weight="700">INSTANT RESULT</text>
+  <text x="226" y="146" fill="#166534" font-family="system-ui, sans-serif" font-size="24" font-weight="800">$42.80</text>
+  <rect x="226" y="162" width="112" height="22" rx="6" fill="#16A34A" fill-opacity="0.14"/>
+  <text x="242" y="177" fill="#15803D" font-family="system-ui, sans-serif" font-size="10" font-weight="700">JSON • CSV • PDF</text>
+
+  <!-- Mini Chart Bars -->
+  <rect x="64" y="176" width="136" height="78" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="82" y="218" width="16" height="24" rx="4" fill="#93C5FD"/>
+  <rect x="106" y="204" width="16" height="38" rx="4" fill="#3B82F6"/>
+  <rect x="130" y="192" width="16" height="50" rx="4" fill="#155EEF"/>
+  <rect x="154" y="208" width="16" height="34" rx="4" fill="#7C3AED"/>
+
+  <!-- Floating AI Card -->
+  <rect x="330" y="84" width="154" height="82" rx="16" fill="#FFFFFF" stroke="#D9E4FF" stroke-width="1.5"/>
+  <rect x="346" y="100" width="32" height="32" rx="9" fill="url(#htBlue)"/>
+  <path d="M362 108L364.5 113.5L370 116L364.5 118.5L362 124L359.5 118.5L354 116L359.5 113.5L362 108Z" fill="#FFFFFF"/>
+  <text x="388" y="114" fill="#101828" font-family="system-ui, sans-serif" font-size="12" font-weight="700">AI &amp; FinOps</text>
+  <text x="388" y="129" fill="#667085" font-family="system-ui, sans-serif" font-size="10">103 Free Tools</text>
+  <rect x="346" y="142" width="122" height="10" rx="5" fill="#EFF4FF"/>
+  <rect x="346" y="142" width="84" height="10" rx="5" fill="#155EEF"/>
+
+  <!-- Floating Code Badge -->
+  <rect x="304" y="216" width="174" height="76" rx="16" fill="#0F172A"/>
+  <text x="322" y="242" fill="#93C5FD" font-family="monospace" font-size="11" font-weight="700">{ "free": true,</text>
+  <text x="322" y="260" fill="#86EFAC" font-family="monospace" font-size="11">  "tools": 103,</text>
+  <text x="322" y="278" fill="#C4B5FD" font-family="monospace" font-size="11">  "paywall": 0 }</text>
+</svg>
